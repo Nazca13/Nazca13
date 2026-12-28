@@ -23,12 +23,15 @@
 
 <img src="https://raw.githubusercontent.com/Nazca13/Nazca13/output/snake.svg" alt="Snake animation" />
 
-###
+###### 💖 Support My Work
 
- ### 💖 Support My Work
+<a href="https://saweria.co/Nazca13" target="_blank">
+  <img src="https://shields.io" height="36" alt="Saweria" />
+</a>
+<a href="https://ko-fi.com/nazca13" target="_blank">
+  <img src="https://ko-fi.com" height="36" alt="Buy Me a Coffee at ko-fi.com" />
+</a>
 
-[![Saweria](https://shields.io)](https://saweria.co)
-[![Ko-fi](https://shields.io)](https://ko-fi.com)
 
 
   
