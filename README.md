@@ -25,10 +25,11 @@
 
 ###
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/paypal.me/NazcaNokaze) 
+ ### 💖 Support My Work
 
-  <a href='https://ko-fi.com' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://ko-fi.com' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+[![Saweria](https://shields.io)](https://saweria.co)
+[![Ko-fi](https://shields.io)](https://ko-fi.com)
+
 
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
